@@ -548,9 +548,12 @@ def label(classifier: IEmailClassifier):
         .build()
     )
     fetcher = EmailFetcher(service, query_filter=query_filter)
+    count = 0
     for email in fetcher.fetch_emails():
         msg_id = email["id"]
         labeller.process_message(msg_id)
+        count += 1
+    print(f"==> Labelled {count} emails.")
 
 
 # -------------------------------------------------------------------------
