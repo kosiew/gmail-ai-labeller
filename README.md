@@ -2,6 +2,20 @@
 
 This script adds labels to mails in my gmail for easy management.
 
+## Setup
+
+The sklearn classifier uses NLTK WordNet data. Install the Python dependencies, then download the required NLTK corpora with the same Python environment used to run the app:
+
+```sh
+python -m nltk.downloader wordnet omw-1.4
+```
+
+If using the repo virtualenv directly:
+
+```sh
+.venv/bin/python -m nltk.downloader -d ~/nltk_data wordnet omw-1.4
+```
+
 ## Running Typer Commands
 
 To run the Typer commands, use the following syntax:
